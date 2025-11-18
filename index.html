@@ -15,12 +15,13 @@
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
             background: linear-gradient(to bottom, #f8f9fa, #ffffff);
             min-height: 100vh;
-            padding: 20px;
+            padding: 20px 0;
         }
 
         .container {
             max-width: 1200px;
-            margin: 0 0;
+            margin: 0 auto;
+            padding: 0 20px;
         }
 
         /* Main Content */
@@ -68,7 +69,7 @@
         }
 
         .badge {
-            color: #2563eb;
+            color: green;
             font-size: 14px;
             font-weight: 600;
             text-transform: uppercase;
@@ -77,11 +78,24 @@
         }
 
         h1 {
-            font-size: 48px;
+            font-size: 32px;
             font-weight: 600;
-            line-height: 1.2;
+            line-height: 1;
             color: #1a1a1a;
             margin-bottom: 24px;
+        }
+
+        .logo {
+            font-size: 42px;
+            margin-bottom: 15px;
+            .ai-text {
+                color: linear-gradient(to right, #2563eb, #764ba2);
+                background: linear-gradient(to right, #2563eb, #764ba2);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                text-fill-color: transparent;
+            }
         }
 
         .description {
@@ -200,17 +214,17 @@
             </div>
 
             <div class="content">
-                <div class="badge">Coming Soon</div>
-                <h1>A new kind of project management app</h1>
+                <h1 class="logo">roob<span class="ai-text">ai</span> <span class="badge">Coming Soon</span></h1>
+                <h1>Your Money, Made Predictable.</h1>
                 <p class="description">
-                    We are changing the way people collaborate remotely in a radically new way. Sign up and get early access.
+                    Stop guessing your monthly budget. Our system learns your real spending patterns, predicts irregular expenses, and helps you make smarter decisions automatically.
                 </p>
                 
                 <form class="email-form">
                     <input 
                         type="email" 
                         class="email-input" 
-                        placeholder="Enter your email"
+                        placeholder="john@example.com"
                         required
                     >
                     <button type="submit" class="submit-button" aria-label="Submit"></button>
