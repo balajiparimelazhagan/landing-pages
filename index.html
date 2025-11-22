@@ -187,6 +187,78 @@
             color: #666;
         }
 
+        /* Feedback Section */
+        .feedback-section {
+            padding: 20px 0;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .feedback-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .feedback-title {
+            font-size: 28px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .feedback-subtitle {
+            font-size: 16px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .feedback-form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .feedback-textarea {
+            width: 100%;
+            padding: 16px 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 16px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .feedback-textarea:focus {
+            border-color: #2563eb;
+        }
+
+        .feedback-submit-button {
+            align-self: flex-end;
+            padding: 14px 32px;
+            background: #2563eb;
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .feedback-submit-button:hover {
+            background: #1d4ed8;
+        }
+
+        .feedback-submit-button:disabled {
+            background: #9ca3af;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
         /* Responsive */
         @media (max-width: 968px) {
             .main-content {
@@ -200,6 +272,14 @@
 
             .phone-wrapper img {
                 max-width: 300px;
+            }
+
+            .feedback-section {
+                padding: 40px 0;
+            }
+
+            .feedback-title {
+                font-size: 24px;
             }
         }
     </style>
@@ -240,11 +320,28 @@
                 </div> -->
             </div>
         </main>
+
+        <!-- Feedback Section -->
+        <section class="feedback-section">
+            <div class="feedback-container">
+                <h2 class="feedback-title">Share Your Feedback</h2>
+                <p class="feedback-subtitle">We'd love to hear your thoughts. Your feedback is anonymous and helps us improve.</p>
+                <form class="feedback-form">
+                    <textarea 
+                        class="feedback-textarea" 
+                        placeholder="Tell us what you think... (your feedback is anonymous)"
+                        required
+                    ></textarea>
+                    <button type="submit" class="feedback-submit-button">Submit Feedback</button>
+                </form>
+            </div>
+        </section>
     </div>
     
     <!-- Email capture scripts -->
     <script src="config.js"></script>
     <script src="email-handler.js"></script>
+    <script src="feedback-handler.js"></script>
 </body>
 </html>
 
