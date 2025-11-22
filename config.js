@@ -3,6 +3,6 @@
 const CONFIG = {
     // Google Sheets Configuration
     sheets: {
-        webAppUrl: 'https://script.google.com/macros/s/AKfycby-v6AdExUm0sNvI1zXlr9BjQZTEZBWIzKjr4Mx9GHbCopJMc5YeXlLLwpzcpb_pTL1/exec'
+        webAppUrl: 'https://script.google.com/macros/s/AKfycbz5Jpz4mtfcGOy6SFHZetivXXaMy1QDWoipF64clLL6nP0zFGAh8_AEGuzfa2ODoDSH/exec'
     }
 };
